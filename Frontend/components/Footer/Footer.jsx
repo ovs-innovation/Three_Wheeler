@@ -145,17 +145,32 @@ export default function Footer() {
       </div>
 
       {/* Corporate Info & Disclaimer Row */}
-      <div className="max-w-7xl mx-auto px-4 py-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div className="max-w-7xl mx-auto px-4 py-6 border-t border-gray-200 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div className="space-y-2 text-xs text-gray-500">
           <div className="flex items-center"><MapPin className="w-3.5 h-3.5 mr-2 text-primary flex-shrink-0" /> 3Pahia India Pvt. Ltd., Okhla Industrial Area, Phase-III, New Delhi, 110020</div>
           <div className="flex items-center"><Mail className="w-3.5 h-3.5 mr-2 text-primary flex-shrink-0" /> support@3pahia.in</div>
         </div>
 
         {/* Disclaimer notes */}
-        <div className="text-left md:text-right text-[10px] text-gray-500 space-y-1">
-          <p>© {new Date().getFullYear()} 3Pahia. All Rights Reserved.</p>
-          <p>Ex-showroom prices listed are indicative and vary by state. T&C apply.</p>
+        <div className="text-left md:text-right text-[11px] text-gray-500">
+          <p>Ex-showroom prices listed are indicative and vary by state. T&amp;C apply.</p>
         </div>
+      </div>
+
+      {/* Bottom Copyright & Developer Credit Bar */}
+      <div className="max-w-7xl mx-auto px-4 py-5 border-t border-gray-200 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-gray-500">
+        <p>© {new Date().getFullYear()} 3Pahia. All Rights Reserved.</p>
+        <p>
+          Developed by{' '}
+          <a
+            href="https://vastoratech.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary font-bold hover:text-primary-dark transition-colors"
+          >
+            VastoraTech
+          </a>
+        </p>
       </div>
     </footer>
   );
